@@ -26,6 +26,8 @@ http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
 
+http://tracker.bittor.pw:1337/announce
+
 http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
@@ -89,8 +91,6 @@ https://tracker.aburaya.live:443/announce
 https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
-
-https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
 
